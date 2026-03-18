@@ -15,7 +15,7 @@
 		"format": "npx prettier . --write && biome check --write"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "12.6.10",
+		"@astrojs/cloudflare": "13.1.2",
 		"@astrojs/mdx": "4.3.8",
 		"@astrojs/rss": "4.0.13",
 		"@astrojs/sitemap": "^3.6.0",
@@ -33,6 +33,6 @@
 		"prettier": "^3.7.4",
 		"prettier-plugin-astro": "^0.14.1",
 		"prettier-plugin-tailwindcss": "^0.7.2",
-		"wrangler": "^4.45.2"
+		"wrangler": "^4.75.0"
 	}
 }
